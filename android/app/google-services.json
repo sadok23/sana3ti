@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "992145510391",
+    "project_id": "projer-e5c35",
+    "storage_bucket": "projer-e5c35.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:992145510391:android:b88a4d9edcb3e7e2cc28f2",
+        "android_client_info": {
+          "package_name": "com.example.sana3ti"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDk9o2YylzeT2pecMvXDenaOP5G5fpPrU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
